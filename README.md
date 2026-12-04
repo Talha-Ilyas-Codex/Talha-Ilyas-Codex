@@ -55,10 +55,18 @@ A simple notes application built using HTML, CSS and JavaScript.
 
 ---
 
+---
+
+## 📊 GitHub Statistics
+
 <div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Talha-Ilyas-Codex&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Talha-Ilyas-Codex&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+</div>
 
-### 💡 "Consistency is the key to progress."
+---
 
-**Thanks for visiting my profile! ⭐**
-
+<div align="center">
+  💡 <b>"Consistency is the key to progress."</b><br><br>
+  Thanks for visiting my profile! ⭐
 </div>
